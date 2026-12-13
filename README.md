@@ -58,8 +58,8 @@ Taken on a Steam Deck (LCD), in Game Mode. The launcher:
 
 ## Installing
 
-1. In **Desktop Mode**, download the latest `OpenMoHAA-….-x86_64.AppImage` from
-   [Releases](../../releases). Put it somewhere it can stay, such as `~/Applications`.
+1. In **Desktop Mode**, download `OpenMoHAA-….-x86_64.AppImage` from the
+   [latest release](../../releases/latest). Put it somewhere it can stay, such as `~/Applications`.
 2. Make it executable: right-click it → **Properties** → **Permissions** → tick **Is
    executable** (or run `chmod +x` on it).
 3. From your GOG account, download the **Windows** installer of *Medal of Honor: Allied

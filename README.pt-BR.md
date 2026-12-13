@@ -60,8 +60,8 @@ Capturadas num Steam Deck (LCD), no Modo de Jogo. O launcher:
 
 ## Instalação
 
-1. No **Modo Desktop**, baixe o `OpenMoHAA-….-x86_64.AppImage` mais recente em
-   [Releases](../../releases). Deixe num lugar fixo, como `~/Applications`.
+1. No **Modo Desktop**, baixe o `OpenMoHAA-….-x86_64.AppImage` da
+   [versão mais recente](../../releases/latest). Deixe num lugar fixo, como `~/Applications`.
 2. Torne o arquivo executável: botão direito nele → **Propriedades** → **Permissões** → marque
    **É executável** (ou rode `chmod +x` nele).
 3. Na sua conta da GOG, baixe o instalador de **Windows** do *Medal of Honor: Allied Assault
