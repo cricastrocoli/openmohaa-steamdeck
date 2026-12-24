@@ -33,8 +33,10 @@ version it was built from.
 - **Rumble** when you fire, get hit or something explodes nearby.
 - **Aim assist** in single player with a controller (optional), lean by holding or tapping, and the Garand's
   reload with a partial clip.
-- Up to **90 fps** on the OLED model, graphics presets, brightness picked from a scene of
+- Up to **90 fps** on the OLED model, graphics presets, a longer distance for detailed models, brightness picked from a scene of
   your saves, 4:3 or widescreen.
+- **Settings menu inside the game**: pause and press Y to change the frame rate, aim, gyro,
+  trackpad, rumble and more without leaving the mission.
 - **Docked or in Desktop Mode**: mouse and keyboard (with their own mouse speed), and an
   external monitor at its full resolution and refresh rate, display scaling included.
 - **Saves** move between the Deck, Android and a PC (import and export on the Files page).

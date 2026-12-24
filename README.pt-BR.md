@@ -34,8 +34,10 @@ exatamente de qual código ela foi feita.
 - **Vibração** quando você atira, leva um tiro ou algo explode perto.
 - **Mira assistida** no modo campanha com controle (opcional), inclinar segurando ou tocando, e a recarga da
   Garand com o pente pela metade.
-- Até **90 fps** no modelo OLED, predefinições de gráficos, brilho escolhido numa cena dos seus
+- Até **90 fps** no modelo OLED, predefinições de gráficos, modelos detalhados a uma distância maior, brilho escolhido numa cena dos seus
   saves, 4:3 ou widescreen.
+- **Menu de ajustes dentro do jogo**: pause e aperte Y para mudar a taxa de quadros, a mira,
+  o giroscópio, o trackpad, a vibração e mais, sem sair da missão.
 - **Na dock ou no Modo Desktop**: mouse e teclado (com velocidade própria do mouse) e monitor
   externo na resolução e frequência totais, mesmo com escala de tela.
 - **Saves** passam entre o Deck, o Android e um PC (importar e exportar na página Arquivos do
