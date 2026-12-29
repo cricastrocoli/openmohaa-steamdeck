@@ -38,6 +38,8 @@ exatamente de qual código ela foi feita.
   saves, 4:3 ou widescreen.
 - **Menu de ajustes dentro do jogo**: pause e aperte Y para mudar a taxa de quadros, a mira,
   o giroscópio, o trackpad, a vibração e mais, sem sair da missão.
+- **Menus do jogo pelo direcional**: de botão em botão, pelas listas e pelas barras
+  deslizantes. Os analógicos e o trackpad continuam movendo o ponteiro.
 - **Na dock ou no Modo Desktop**: mouse e teclado (com velocidade própria do mouse) e monitor
   externo na resolução e frequência totais, mesmo com escala de tela.
 - **Saves** passam entre o Deck, o Android e um PC (importar e exportar na página Arquivos do

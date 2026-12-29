@@ -37,6 +37,8 @@ version it was built from.
   your saves, 4:3 or widescreen.
 - **Settings menu inside the game**: pause and press Y to change the frame rate, aim, gyro,
   trackpad, rumble and more without leaving the mission.
+- **The game's menus with the D-pad**: from button to button, through the lists and along the
+  sliders. The sticks and the trackpad still move the pointer.
 - **Docked or in Desktop Mode**: mouse and keyboard (with their own mouse speed), and an
   external monitor at its full resolution and refresh rate, display scaling included.
 - **Saves** move between the Deck, Android and a PC (import and export on the Files page).
